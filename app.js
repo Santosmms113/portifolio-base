@@ -9,15 +9,15 @@ const portfolio = {
         "nome": "Leandro Messias",
         "cargo": "Estudante de Tecnologia | Desenvolvedor(a)",
         "resumo": "Apaixonado por resolver problemas com código, aprender novas tecnologias e construir projetos práticos.",
-        "foto": "./assets/avatar-placeholder.png",
+        "foto": "C:\Users\TEMP.LABFIES.040\Documents\portifolio-base\img",
         "links": [
             {
                 "rotulo": "GitHub",
-                "url": "https://github.com"
+                "url": "https://github.com/Santosmms113"
             },
             {
                 "rotulo": "LinkedIn",
-                "url": "https://linkedin.com"
+                "url": "https://www.linkedin.com/in/leandro-messias-01aa80338?utm_source=share_via&utm_content=profile&utm_medium=member_android"
             }
         ]
     },
